@@ -18,6 +18,8 @@ In your forked GitHub repo page, click on the green "Code" button and copy the H
 
 4. Then navigate into the project folder, `cd paintArtware1.0`
 
+# download server dependencies
+
 Because our collaborative concept requires custom back-end (ie. server side) code, we're going to be writing our own custom server. You'll need to have [node.js](https://nodejs.org/en/) installed in order to run the custom server. Once installed you'll have 2 new command line tools you'll be able to use in your terminal `node` (to run our server) and `npm` to download our server-side "dependencies", which you'll need to do before running our server for the first time.
 
 5. `npm install` to download all the server side dependencies listed in our project's [package.json](https://github.com/net-art-and-cultures/net-artware-v3/blob/main/package.json)
@@ -27,6 +29,6 @@ Because our collaborative concept requires custom back-end (ie. server side) cod
 
 Assuming you've got your terminal in the `paintArtware1.0` project folder, the next thing we need to setup is your project's "upstream". Because this project was cloned from your GitHub account, git knows that this local version on your computer is associated with a "remote" (online) version on your GitHub, this version is given the name "origin" by default. You can list all the associated remote versions of your project by running `git remote -v` which will display the names and URLs for all the remote versions. This will be the version that you "push" (aka upload) code to when you've made changes locally so that the rest of your collaborators (and myself) can check in on your progress and also so that you can later create Pull Requests (PRs) when you're ready to contribute your work back into the main class repo. But in order for you to "pull" (aka download and merge) changes from the class repo made by your collaborators you'll need to let git know where our project's main code lives (ie. the class repo). To do this...
 
-5. run `git remote add upstream https://github.com/net-art-and-cultures/net-artware-v3.git` (that's the git URL to the class repo).
+6. run `git remote add upstream https://github.com/net-art-and-cultures/net-artware-v3.git` (that's the git URL to the class repo).
 
 Now when you run `git remote -v` you should see both your "origin" (your forked GitHub repo) as well as the "upstream" (the original class GitHub repo you just added) in your list of remote repositories. Later when there are updates made to the class repo that you want to download and merge into your local repository you'll be able to run `git pull upstream main` which essentially means *"pull" any changes made on the "main" branch of the "upstream" repo (ie the class repo) into my local project*.
