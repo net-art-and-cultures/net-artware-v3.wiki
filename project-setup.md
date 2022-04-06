@@ -20,7 +20,7 @@ In your forked GitHub repo page, click on the green "Code" button and copy the H
 
 Because our collaborative concept requires custom back-end (ie. server side) code, we're going to be writing our own custom server. You'll need to have [node.js](https://nodejs.org/en/) installed in order to run the custom server. Once installed you'll have 2 new command line tools you'll be able to use in your terminal `node` (to run our server) and `npm` to download our server-side "dependencies", which you'll need to do before running our server for the first time.
 
-5.`npm install` to download all the server side dependencies listed in our project's [package.json](https://github.com/net-art-and-cultures/net-artware-v3/blob/main/package.json)
+5. `npm install` to download all the server side dependencies listed in our project's [package.json](https://github.com/net-art-and-cultures/net-artware-v3/blob/main/package.json)
 
 # setup remote upstream
 ### (connecing your local repo to the class repo)
