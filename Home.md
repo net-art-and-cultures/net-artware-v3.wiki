@@ -2,3 +2,10 @@ In this project we'll be working together as an open source arts collective. We'
 
 - [Setting Up Your Local Project](project-setup)
 - [Working on Tasks](collaborative-workflow)
+
+Working with the Artware Framework
+
+- [creating tools (ie.brushes)](creating-tools)
+- [creating functions](creating-functions)
+- creating options (TBD if necessary)
+- creating filters (TBD if necessary)
