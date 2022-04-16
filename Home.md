@@ -3,7 +3,7 @@ In this project we'll be working together as an open source arts collective. We'
 - [Setting Up Your Local Project](project-setup)
 - [Working on Tasks](collaborative-workflow)
 
-## Working with the Artware Framework
+## Artware Framework (documentation)
 
 **front end (client-side)**
 - [creating tools (ie.brushes)](creating-tools)
