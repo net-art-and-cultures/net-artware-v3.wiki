@@ -31,9 +31,9 @@ This is a place to run any arbitrary code with a purpose outside that of the oth
 window.functions.export = {
   name: 'export',
   type: 'File',
-  run: function () {
+  run: function (e) {
     // encodes the canva's image data into a URL
-    const url = app.canvas.toDataURL()
+    const url = e.canvas.toDataURL()
     // creates an <a> element (used to create clickable links)
     const a = document.createElement('a')
     // changes the element to: <a download="artware.png">
