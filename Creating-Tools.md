@@ -1,5 +1,3 @@
-# Creating Tools
-
 Assuming you have an artware.js project setup, start by creating a new JavaScript file in the `/js/tools` directory which looks like this:
 ```js
 window.tools.EXAMPLE = {
