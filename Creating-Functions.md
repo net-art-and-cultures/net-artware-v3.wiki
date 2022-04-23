@@ -1,5 +1,3 @@
-# Creating Functions
-
 Assuming you have an artware.js project setup, start by creating a new JavaScript file in the `/js/functions` directory which looks like this:
 ```js
 window.functions.EXAMPLE = {
