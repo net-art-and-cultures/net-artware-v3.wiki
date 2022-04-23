@@ -54,21 +54,20 @@ events: {
 Where `EVENT_NAME` should be a valid [window event](https://developer.mozilla.org/en-US/docs/Web/API/Window#events) name. A common pattern is to create `mousedown`, `mouseup` and `mousemove` event functions where the `mousedown` and `mouseup` functions are used to change your tool's internal state's `mousePressed` property to `true` and `false` respectively. Your `mousemove` function can then check it's internal state to see if the user has this tool selected *and* if the mouse is currently pressed. If so, it can proceed to do whatever it is your tool does, in the example below our tool draws circles at the mouse's location.
 ```js
 events: {
-  mousedown: function () {
-    this.state.mousePressed = true
+  mousedown: function (e) {
+    e.state.mousePressed = true
   },
-  mouseup: function () {
-    this.state.mousePressed = false
+  mouseup: function (e) {
+    e.state.mousePressed = false
   },
   mousemove: function (e) {
-    if (this.state.selected && this.state.mousePressed) {
-      const mouse = app.eventToMouse(e)
-      app.ctx.fillRect(mouse.x, mouse.y, 50, 50)
+    if (e.state.selected && e.state.mousePressed) {
+      e.ctx.fillRect(e.mouse.x, e.mouse.y, 50, 50)
     }
   }
 }
 ```
 
-The example above assumes we named the instance of our `Artware` class `app`, because of this we can use some of the Artware framework's methods like `app.eventToMouse(e)` to get the current `x, y` coordinats of the mouse relative to our app's canvas, or `app.ctx` to draw to our canvas's context.
+Web browser mouse events always pass an object (which we've declared as `e` in the example above) with a whole set of properties related to the mouse event (see the [MouseEvent](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent) properties list). Becuase our events are handled by the **artware.js** framework, we also have access to a few additional properties like our apps canvas and it's context via `e.canvas` and `ae.ctx`, as well as `e.state` which gives us access to our tool's state object (this is essentially a shorthand for `window.tools.EXAMPLE.state`)
 
-There are loads of HTML5 Canvas tutorials online, including on the [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial), when following these tutorials make sure to write `app.ctx` in place of whatever variable name the tutorial states in their example (sometimes this is simply `ctx` other times it may be `context`)
+There are loads of HTML5 Canvas tutorials online, including on the [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial) and "[cheat sheets](http://softwarestudies.mlog.taik.fi/files/2011/10/HTML5_Canvas_Cheat_Sheet.png)", when following these tutorials make sure to write `e.ctx` in place of whatever variable name the tutorial states in their example (sometimes this is simply `ctx` other times it may be `context`)
